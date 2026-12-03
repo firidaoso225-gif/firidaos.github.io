@@ -1,4 +1,4 @@
-# Projets académiques - BUT Génie Chimique – Génie des Procédés
+# Projets académiques - BUT Génie Chimique - Génie des Procédés
 
 ## Introduction
 Au cours de ma deuxième année de BUT Génie Chimique – Génie des Procédés, j’ai réalisé un projet complet portant sur le **bilan thermique d’une réaction chimique**, réparti en deux parties :  
